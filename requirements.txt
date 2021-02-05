@@ -1,3 +1,4 @@
 # dependencies of the kivy_qr_displayer portion
+kivy_garden.qrcode
 ae_kivy_app
 
