@@ -40,7 +40,7 @@ from kivy.properties import StringProperty          # type: ignore # pylint: dis
 from ae.kivy_app import FlowPopup                   # type: ignore
 
 
-__version__ = '0.1.1'
+__version__ = '0.1.2'
 
 
 Builder.load_string('''\
@@ -70,4 +70,4 @@ Builder.load_string('''\
 
 class QrDisplayerPopup(FlowPopup):
     """ qr code displayer. """
-    qr_content = StringProperty()
+    qr_content = StringProperty()       #: string for to name the content that get displayed as QR code
