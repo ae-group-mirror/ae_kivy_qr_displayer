@@ -10,7 +10,7 @@ Kivy Garden :mod:`kivy_garden.qrcode` module.
 qr displayer popup usage
 ------------------------
 
-For to display a QR code instantiate :class:`QrDisplayerPopup` specifying in the `title` property of the popup the
+To display a QR code instantiate :class:`QrDisplayerPopup` specifying in the `title` property of the popup the
 string to encode to a QR image and in the `qr_content` property a short string describing the content of the string
 to encode. After that call the `open` method::
 
@@ -31,17 +31,20 @@ translation texts provided in the resources of this ae namespace portion.
     If your app is providing i18n translations then the `qr_content` string has to be translated (e.g. by using
     :meth:`~ae.kivy_app.get_txt` or :meth:`~ae.i18n.get_text`) before it gets passed to the popup kwargs.
 
-For to support additional languages simply add the translations texts to your app's translation texts resources or
+To support additional languages simply add the translations texts to your app's translation texts resources or
 submit a PR to add them to this ae namespace portion.
 """
 from kivy.lang import Builder                       # type: ignore
 from kivy.properties import StringProperty          # type: ignore # pylint: disable=no-name-in-module
 
+from ae.i18n import register_package_translations   # type: ignore
 from ae.kivy_app import FlowPopup                   # type: ignore
 
 
-__version__ = '0.1.2'
+__version__ = '0.1.3'
 
+
+register_package_translations()
 
 Builder.load_string('''\
 #: import _q_ kivy_garden.qrcode
@@ -58,7 +61,7 @@ Builder.load_string('''\
                 # duplicate backslash (in \\n) prevents Kivy rule parsing exception
                 _("The {root.qr_content} shown in the window title is underneath encoded as QR code.") \
                 + _("\\nEither manually type/copy the window title string or use a QR code reader.") \
-                + _("\\n\\nTap outside of this window for to close it.")
+                + _("\\n\\nTap outside of this window to close it.")
             text_size: root.width - self.parent.padding[0] * 2.1, None
             size_hint_y: None
             height: self.texture_size[1] or self.height     # `or self.height` needed else height->42 w/ sideloading url
@@ -70,4 +73,4 @@ Builder.load_string('''\
 
 class QrDisplayerPopup(FlowPopup):
     """ qr code displayer. """
-    qr_content = StringProperty()       #: string for to name the content that get displayed as QR code
+    qr_content = StringProperty()       #: string to name the content that get displayed as QR code
