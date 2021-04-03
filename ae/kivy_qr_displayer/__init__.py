@@ -37,21 +37,21 @@ submit a PR to add them to this ae namespace portion.
 from kivy.lang import Builder                       # type: ignore
 from kivy.properties import StringProperty          # type: ignore # pylint: disable=no-name-in-module
 
+# noinspection PyUnresolvedReferences
+from kivy_garden.qrcode import QRCodeWidget         # type: ignore # noqa: F401
+
 from ae.i18n import register_package_translations   # type: ignore
 from ae.kivy_app import FlowPopup                   # type: ignore
 
 
-__version__ = '0.1.3'
+__version__ = '0.1.4'
 
 
 register_package_translations()
 
 Builder.load_string('''\
-#: import _q_ kivy_garden.qrcode
-
 <QrDisplayerPopup>
     title: "string to codify"
-    size_hint: 0.69 if app.landscape else 0.96, 0.96 if app.landscape else 0.69
     BoxLayout:
         orientation: 'vertical'
         spacing: '18sp'
@@ -62,9 +62,9 @@ Builder.load_string('''\
                 _("The {root.qr_content} shown in the window title is underneath encoded as QR code.") \
                 + _("\\nEither manually type/copy the window title string or use a QR code reader.") \
                 + _("\\n\\nTap outside of this window to close it.")
-            text_size: root.width - self.parent.padding[0] * 2.1, None
+            text_size: root.width - self.parent.padding[0] - self.parent.padding[2], None
             size_hint_y: None
-            height: self.texture_size[1] or self.height     # `or self.height` needed else height->42 w/ sideloading url
+            height: self.texture_size[1]
         QRCodeWidget:
             data: root.title
             show_border: False      # QRCodeWidget border bug (if root window pos of QR image is not at 0, 0); issue #13
