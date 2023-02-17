@@ -1,12 +1,12 @@
-<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project ae V0.2.85 -->
-<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev_tpl_namespace_root V0.3.6 -->
-# kivy_qr_displayer 0.3.6
+<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project ae.ae V0.3.90 -->
+<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.tpl_namespace_root V0.3.12 -->
+# kivy_qr_displayer 0.3.7
 
 [![GitLab develop](https://img.shields.io/gitlab/pipeline/ae-group/ae_kivy_qr_displayer/develop?logo=python)](
     https://gitlab.com/ae-group/ae_kivy_qr_displayer)
 [![LatestPyPIrelease](
-    https://img.shields.io/gitlab/pipeline/ae-group/ae_kivy_qr_displayer/release0.2.6?logo=python)](
-    https://gitlab.com/ae-group/ae_kivy_qr_displayer/-/tree/release0.2.6)
+    https://img.shields.io/gitlab/pipeline/ae-group/ae_kivy_qr_displayer/release0.3.6?logo=python)](
+    https://gitlab.com/ae-group/ae_kivy_qr_displayer/-/tree/release0.3.6)
 [![PyPIVersions](https://img.shields.io/pypi/v/ae_kivy_qr_displayer)](
     https://pypi.org/project/ae-kivy-qr-displayer/#history)
 
@@ -71,5 +71,5 @@ https://gitlab.com/ae-group/ae_kivy_qr_displayer/-/blob/develop/CONTRIBUTING.rst
 
 information on the features and usage of this portion are available at
 [ReadTheDocs](
-https://ae.readthedocs.io/en/latest/_autosummary/ae.kivy_qr_displayer.html#module-ae.kivy_qr_displayer
+https://ae.readthedocs.io/en/latest/_autosummary/ae.kivy_qr_displayer.html
 "ae_kivy_qr_displayer documentation").
