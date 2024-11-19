@@ -49,7 +49,7 @@ from ae.i18n import register_package_translations   # type: ignore
 from ae.kivy.widgets import FlowPopup               # type: ignore
 
 
-__version__ = '0.3.8'
+__version__ = '0.3.9'
 
 
 register_package_translations()
