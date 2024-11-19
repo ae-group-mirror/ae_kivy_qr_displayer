@@ -1,3 +1,5 @@
 # dependencies of the kivy_qr_displayer portion
+typing_extensions
+qrcode
 kivy_garden.qrcode
 ae_kivy
