@@ -49,7 +49,7 @@ from ae.i18n import register_package_translations   # type: ignore
 from ae.kivy.widgets import FlowPopup               # type: ignore
 
 
-__version__ = '0.3.9'
+__version__ = '0.3.10'
 
 
 register_package_translations()
@@ -73,7 +73,7 @@ Builder.load_string('''\
             _("The displayed QR code contains the [b]{root.qr_content}[/b] shown in the window title.") \
             + _("\\nEither copy manually the window title string or use a QR code reader.") \
             + _("\\n\\nTap outside of this window to close it.")
-        text_size: root.optimal_content_width - self.padding_x * 2.1, None
+        text_size: root.optimal_content_width - self.padding[0] * 2.1, None
         size_hint_y: None
         height: self.texture_size[1]
         padding: sp(18), sp(9)
