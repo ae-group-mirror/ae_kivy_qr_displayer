@@ -17,23 +17,23 @@ after that call the `open` method::
     qr_displayer = QrDisplayerPopup(title="string to encode", qr_content="what to encode")
     qr_displayer.open()
 
-alternatively you can simply :meth:`change the application flow <ae.gui_app.change_flow>` to
+alternatively, you can :meth:`change the application flow <ae.gui.utils.change_flow>` to
 `id_of_flow('open', 'qr_displayer')` (see also :ref:`application flow`)::
 
      main_app.change_flow(id_of_flow('open', 'qr_displayer'),
                           popup_kwargs=dict(title="string to encode",
                                             qr_content="what to encode"))
 
-the label texts used by this popup widget are automatically translated into the german and spanish language via the
+the label texts used by this popup widget are automatically translated into the German and Spanish language via the
 translation texts provided in the resources of this ae namespace portion.
 
 .. note::
-    if your app is providing i18n translations then the `qr_content` string has to be translated (e.g. by using
+    if your app is providing i18n translations, then the `qr_content` string has to be translated (e.g., by using
     :meth:`~ae.kivy.i18n.get_txt` or :meth:`~ae.i18n.get_text`) before it gets passed to the popup kwargs.
 
-to support additional languages simply add the translations texts to your app's translation texts resources or submit a
-PR to add them to this ae namespace portion. alternatively you could put different wording by specifying also the
-english translation text.
+to support additional languages, simply add the translation texts to your app's translation texts resources or submit a
+PR to add them to this ae namespace portion. alternatively, you could put different wording by specifying also the
+ English translation text.
 
 .. hint::
     apart from `root.qr_content` you can also use `root.title` in the translation texts to repeat/mention the string to
@@ -49,7 +49,7 @@ from ae.i18n import register_package_translations   # type: ignore
 from ae.kivy.widgets import FlowPopup               # type: ignore
 
 
-__version__ = '0.3.10'
+__version__ = '0.3.11'
 
 
 register_package_translations()
@@ -80,6 +80,6 @@ Builder.load_string('''\
 ''')
 
 
-class QrDisplayerPopup(FlowPopup):
+class QrDisplayerPopup(FlowPopup):      # pylint: disable=too-many-ancestors
     """ qr code displayer. """
-    qr_content = StringProperty()       #: string to name the content that get displayed as QR code
+    qr_content = StringProperty()       #: string to name the content that gets displayed as QR code
