@@ -1,12 +1,12 @@
-<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project ae.ae v0.3.104 -->
-<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.namespace_root_tpls v0.3.31 -->
-# kivy_qr_displayer 0.3.12
+<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project ae.ae v0.3.108 -->
+<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.namespace_root_tpls v0.3.32 -->
+# kivy_qr_displayer 0.3.13
 
 [![GitLab develop](https://img.shields.io/gitlab/pipeline/ae-group/ae_kivy_qr_displayer/develop?logo=python)](
     https://gitlab.com/ae-group/ae_kivy_qr_displayer)
 [![LatestPyPIrelease](
-    https://img.shields.io/gitlab/pipeline/ae-group/ae_kivy_qr_displayer/release0.3.12?logo=python)](
-    https://gitlab.com/ae-group/ae_kivy_qr_displayer/-/tree/release0.3.12)
+    https://img.shields.io/gitlab/pipeline/ae-group/ae_kivy_qr_displayer/release0.3.13?logo=python)](
+    https://gitlab.com/ae-group/ae_kivy_qr_displayer/-/tree/release0.3.13)
 [![PyPIVersions](https://img.shields.io/pypi/v/ae_kivy_qr_displayer)](
     https://pypi.org/project/ae-kivy-qr-displayer/#history)
 

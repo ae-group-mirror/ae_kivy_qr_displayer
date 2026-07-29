@@ -1,4 +1,4 @@
-# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.3.82
+# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.3.90
 """ setup of ae namespace package portion kivy_qr_displayer: qr code displayer widget. """
 import pathlib
 import sys
@@ -83,7 +83,7 @@ setup_kwargs: dict[str, Any] = {
     },
     'python_requires': '>=3.12',
     'url': 'https://gitlab.com/ae-group/ae_kivy_qr_displayer',
-    'version': '0.3.12',
+    'version': '0.3.13',
     'zip_safe': False,
 }
 

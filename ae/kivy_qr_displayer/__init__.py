@@ -33,7 +33,7 @@ translation texts provided in the resources of this ae namespace portion.
 
 to support additional languages, simply add the translation texts to your app's translation texts resources or submit a
 PR to add them to this ae namespace portion. alternatively, you could put different wording by specifying also the
- English translation text.
+English translation text.
 
 .. hint::
     apart from `root.qr_content` you can also use `root.title` in the translation texts to repeat/mention the string to
@@ -49,7 +49,7 @@ from ae.i18n import register_package_translations   # type: ignore
 from ae.kivy.widgets import FlowPopup               # type: ignore
 
 
-__version__ = '0.3.12'
+__version__ = '0.3.13'
 
 
 register_package_translations()
